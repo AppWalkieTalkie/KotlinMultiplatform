@@ -1,4 +1,4 @@
-package com.example.appwalkietalkie.entities.register
+package com.example.appwalkietalkie.Register.Entities
 
 data class RegisterRequest(
     val first_name: String,
